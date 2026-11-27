@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/DanStasiak/luftwaechter-ha/raw/main/docs/social-preview.png" alt="Luftwächter" width="640"></p>p>
+![Luftwächter](https://github.com/DanStasiak/luftwaechter-ha/raw/main/docs/social-preview.png)
 
 # Hi, I'm Dan
 
