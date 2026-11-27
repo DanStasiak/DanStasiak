@@ -1,16 +1,13 @@
-## Hi there 👋
+<p align="center"><img src="https://github.com/DanStasiak/luftwaechter-ha/raw/main/docs/social-preview.png" alt="Luftwächter" width="640"></p>p>
 
-<!--
-**DanStasiak/DanStasiak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Dan
 
-Here are some ideas to get you started:
+DevOps engineer in Germany. I build open-source tools for **Home Assistant** and **indoor air quality**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+**[Luftwächter widget](https://github.com/DanStasiak/airguard-widget)**: free Windows desktop widget for indoor air quality, ventilation advice and room devices. German and English.
+
+**[Luftwächter for Home Assistant](https://github.com/DanStasiak/luftwaechter-ha)**: integration and sidebar panel with room air quality, ventilation advice and window hints.
+
+**[Caravan Home Assistant](https://github.com/DanStasiak/caravan-home-assistant)**: smart mobile trailer platform for Home Assistant.
