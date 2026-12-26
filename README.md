@@ -11,3 +11,7 @@ DevOps engineer in Germany. I build open-source tools for **Home Assistant** and
 **[Luftwächter for Home Assistant](https://github.com/DanStasiak/luftwaechter-ha)**: integration and sidebar panel with room air quality, ventilation advice and window hints.
 
 **[Caravan Home Assistant](https://github.com/DanStasiak/caravan-home-assistant)**: smart mobile trailer platform for Home Assistant.
+
+## Website and support
+
+All my projects and 3D prints: [www.stasiak.net](https://www.stasiak.net). If something here helps you, you can [buy me a coffee](https://buymeacoffee.com/dstasiak) or [support me via PayPal](https://paypal.biz/DanStasiak).
