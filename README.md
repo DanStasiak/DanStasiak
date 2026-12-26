@@ -1,4 +1,4 @@
-![Luftwächter](https://github.com/DanStasiak/luftwaechter-ha/raw/main/docs/social-preview.png)
+<p align="center"><a href="https://www.stasiak.net"><img src="https://www.stasiak.net/brand/banner-github.png" width="100%" alt="Dan Stasiak: Home Assistant tools, 3D prints, smart caravan"></a></p>
 
 # Hi, I'm Dan
 
