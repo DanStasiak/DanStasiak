@@ -2,7 +2,7 @@
 
 # Hi, I'm Dan
 
-DevOps engineer in Germany. I build open-source tools for **Home Assistant** and **indoor air quality**.
+DevOps manager in Germany. I build open-source tools for **Home Assistant** and **indoor air quality**.
 
 ## Projects
 
