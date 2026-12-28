@@ -14,7 +14,9 @@ DevOps manager in Germany. I build open-source tools for **Home Assistant** and 
 
 **[Wasserwächter](https://github.com/DanStasiak/wasserwaechter)**: watering log, soil moisture and warnings for pots and garden in Home Assistant.
 
-Each of the three has its own app page and a card for any dashboard. Together they fit into one card with the tabs Plant, Water and Air.
+**[Spawächter](https://github.com/DanStasiak/spawaechter)**: guardian for the hot tub in Home Assistant. Warns before it freezes, shows what it costs and remembers filter and water.
+
+Each of the four guardians has its own app page and a card for any dashboard. Plant, water and air fit into one card with three tabs.
 
 **[Caravan Home Assistant](https://github.com/DanStasiak/caravan-home-assistant)**: smart mobile trailer platform for Home Assistant.
 
