@@ -16,7 +16,9 @@ DevOps manager in Germany. I build open-source tools for **Home Assistant** and 
 
 **[Spawächter](https://github.com/DanStasiak/spawaechter)**: guardian for the hot tub in Home Assistant. Warns before it freezes, shows what it costs and remembers filter and water.
 
-Each of the four guardians has its own app page and a card for any dashboard. Plant, water and air fit into one card with three tabs.
+**[Stromwächter](https://github.com/DanStasiak/stromwaechter)**: guardian for the electricity in Home Assistant. Speaks up when a battery, a solar string or a freezer quietly stops working, and shows what runs at night.
+
+Each of the five guardians has its own app page and a card for any dashboard. Plant, water and air fit into one card with three tabs.
 
 **[Caravan Home Assistant](https://github.com/DanStasiak/caravan-home-assistant)**: smart mobile trailer platform for Home Assistant.
 
