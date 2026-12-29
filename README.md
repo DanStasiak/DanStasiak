@@ -20,7 +20,7 @@ DevOps manager in Germany. I build open-source tools for **Home Assistant** and 
 
 Each of the five guardians has its own app page and a card for any dashboard. Plant, water and air fit into one card with three tabs.
 
-**[Caravan Home Assistant](https://github.com/DanStasiak/caravan-home-assistant)**: smart mobile trailer platform for Home Assistant.
+**[The caravan app](https://www.stasiak.net/caravan.html)**: a smart caravan with Home Assistant. It will soon be available to buy and is not open source.
 
 ## Website and support
 
